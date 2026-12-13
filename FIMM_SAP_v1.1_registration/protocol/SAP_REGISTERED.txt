@@ -1,0 +1,10 @@
+﻿status: REGISTERED
+sap_version: 1.1
+registration_platform: Zenodo
+doi: 10.5281/zenodo.24449744
+public_url: https://github.com/ArezooAbasi/discovery-freeze-validation-beataml/tree/main/FIMM_SAP_v1.1_registration
+github_commit: 50f84951f1957fde48f6692b08638d4755201166
+registration_date: 2026-12-13
+sap_sha256: 1D51CF07B2408838FAAD1859CA8B044D784DE7CAD6DD1C5A8F2A7317C8FC2B9D
+amendment_sha256: 9256A476F4B1B7F6546D28E459FB4932B7B0E49334864F37AE6D66929055C612
+frozen_candidate_list_sha256: 80A4FFF8EAFF11155B2B606CCCA1239D1915506BF801C2A43FBC3AE34EE0FC24
