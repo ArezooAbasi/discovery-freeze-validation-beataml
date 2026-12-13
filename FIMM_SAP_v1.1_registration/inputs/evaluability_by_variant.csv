@@ -1,0 +1,4 @@
+variant,patients,diagnosis,evaluable_pairs
+primary,120,74,86
+flt3_unknown_as_negative,120,74,86
+diagnosis_only,74,74,68

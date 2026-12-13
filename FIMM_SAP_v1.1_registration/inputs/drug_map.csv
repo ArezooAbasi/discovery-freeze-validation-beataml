@@ -1,0 +1,78 @@
+beataml_drug,fimm_compound,n_candidates,method
+17-AAG (Tanespimycin),Tanespimycin,1,auto
+A-674563,,0,none
+AGI-5198,AGI-5198,1,auto
+AGI-6780,AGI-6780,1,auto
+AZD1152-HQPA (AZD2811),AZD2811,1,auto
+AZD1480,AZD1480,1,auto
+Alisertib (MLN8237),Alisertib,1,auto
+Axitinib (AG-013736),Axitinib,1,auto
+Azacytidine,Azacitidine,1,manual
+BEZ235,Dactolisib,1,auto
+Bay 11-7085,,0,none
+Bosutinib (SKI-606),Bosutinib,1,auto
+CYT387,Momelotinib,1,auto
+Cabozantinib,Cabozantinib,1,auto
+Canertinib (CI-1033),Canertinib,1,auto
+Crenolanib,Crenolanib,1,auto
+Crizotinib (PF-2341066),Crizotinib,1,auto
+Cytarabine,Cytarabine,1,auto
+DBZ,,0,none
+Dasatinib,Dasatinib,1,auto
+Dovitinib (CHIR-258),Dovitinib,1,auto
+Entospletinib (GS-9973),Entospletinib,1,auto
+Erlotinib,Erlotinib,1,auto
+Foretinib (XL880),Foretinib,1,auto
+GDC-0941,Pictilisib,1,auto
+GSK-1838705A,GSK-1838705A,1,auto
+GW-2580,,0,none
+Gefitinib,Gefitinib,1,auto
+Gilteritinib,,0,none
+INK-128,Sapanisertib,1,auto
+Ibrutinib (PCI-32765),Ibrutinib,1,auto
+Imatinib,Imatinib,1,auto
+JNJ-28312141,,0,none
+JNJ-38877605,JNJ-38877605,1,auto
+JNJ-7706621,,0,none
+KW-2449,KW-2449,1,auto
+LY-333531,Ruboxistaurin,1,auto
+Lapatinib,Lapatinib,1,auto
+Lenalidomide,Lenalidomide,1,auto
+Lenvatinib,Lenvatinib,1,auto
+Linifanib (ABT-869),Linifanib,1,auto
+MGCD-265,,0,none
+MK-2206,MK-2206,1,auto
+MLN120B,,0,none
+Masitinib (AB-1010),Masitinib,1,auto
+Midostaurin,Midostaurin,1,auto
+NF-kB Activation Inhibitor,,0,none
+NVP-ADW742,,0,none
+NVP-TAE684,,0,none
+Neratinib (HKI-272),Neratinib,1,auto
+Nutlin 3a,,0,none
+PD173955,,0,none
+PHA-665752,,0,none
+PI-103,,0,none
+PP242,,0,none
+PRT062607,,0,none
+Palbociclib,Palbociclib,1,auto
+Pazopanib (GW786034),Pazopanib,1,auto
+Pelitinib (EKB-569),Pelitinib,1,auto
+Ponatinib (AP24534),Ponatinib,1,auto
+Quizartinib (AC220),Quizartinib,1,auto
+Regorafenib (BAY 73-4506),Regorafenib,1,auto
+Roscovitine (CYC-202),Seliciclib,1,auto
+SGX-523,SGX-523,1,auto
+SU11274,,0,none
+Saracatinib (AZD0530),Saracatinib,1,auto
+Sorafenib,Sorafenib,1,auto
+Sunitinib,Sunitinib,1,auto
+Tivozanib (AV-951),Tivozanib,1,auto
+Tozasertib (VX-680),Tozasertib,1,auto
+Trametinib (GSK1120212),Trametinib,1,auto
+VX-745,Neflamapimod,1,auto
+Vandetanib (ZD6474),Vandetanib,1,auto
+Vargetef,Nintedanib,1,manual
+Vatalanib (PTK787),Vatalanib,1,auto
+Vemurafenib (PLX-4032),Vemurafenib,1,auto
+Venetoclax,Venetoclax,1,auto

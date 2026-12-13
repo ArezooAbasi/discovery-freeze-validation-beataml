@@ -1,0 +1,77 @@
+{
+  "alpha_power": 0.05,
+  "amendments": [
+    "v1.1 (pre-run, dated before any FIMM association statistic was computed): (1) all parameters are read from sap.json only (no hard-coded defaults in analysis functions); (2) fdr_method, flt3_unknown_policy made explicit (unchanged); contradiction criterion changed from unadjusted p<0.05 to BH q<0.10 (same family and threshold as validation) to control multiplicity symmetrically - decided before any FIMM statistic was computed; (3) data_manifest added (name, size, sha256 of the FIMM files used); (4) harmonisation correction: 'Nutlin 3a' is NOT mapped to 'Nutlin-3' (racemate; 3a is the active enantiomer) - the 139-pair frozen list is unchanged, the number of evaluable pairs falls 87 -> 86 as a consequence; (5) one-shot protocol: RUN_STARTED/RUN_COMPLETED/RUN_FAILED markers, retry only with a dated deviation file."
+  ],
+  "bh_family": "all evaluated pairs of the primary analysis",
+  "bootstrap_B": 2000,
+  "classification": [
+    "validated (concordant, q<validation_fdr)",
+    "contradicted (discordant, q<contradiction_q)",
+    "concordant_ns / discordant_ns, each split into adequately powered (power at EB effect >= power_target) or underpowered",
+    "direction_not_assessable",
+    "not_evaluable (gene absent / drug absent or unmapped / group n<min_group_n)"
+  ],
+  "code_sha256": "2a092d07aa0e02f2c41dd26a3f900353b7cabf7fd9b1796a281d8544e08b6515",
+  "cohort": "FIMM AML (Zenodo 10.5281/zenodo.7370747, File_0..File_6)",
+  "concordance_test": "descriptive only: k/n with Wilson 95% CI and one-sided binomial p; pairs share genes/drugs (not independent)",
+  "contradiction_q": 0.1,
+  "contradiction_rationale": "validated and contradicted use the same BH family (all evaluated primary pairs) and the same threshold q<0.10, so both claims are multiplicity-controlled symmetrically. Fixed before the run; not revisited.",
+  "data_manifest": {
+    "File_0": {
+      "name": "File_0_Common_sample_annotation_252S.xlsx",
+      "sha256": "60810ca63c496dc47d14d7769a2398d3122459554579841b2e22b5fe9a4cff59",
+      "size": 20083
+    },
+    "File_1.1": {
+      "name": "File_1.1_Clinical_summary_186_Patients.xlsx",
+      "sha256": "6ecad42c9ab8c12e9de385d4b32d4bb7200e892ae11e6f8442c2dee013616a41",
+      "size": 98596
+    },
+    "File_2": {
+      "name": "File_2_Drug_library_515D.xlsx",
+      "sha256": "ea46c8b9aa95461a7e47225d94bfaa4e201b8cd0cb7521c264a83503b7d30f35",
+      "size": 67030
+    },
+    "File_3.2": {
+      "name": "File_3.2_Drug_response_DSS_sDSS_164S_17Healthy.xlsx",
+      "sha256": "cde2b098de429fa0301b4141c3ff92ba903bc37fe4cb6655f8b0262f35135d03",
+      "size": 7948186
+    },
+    "File_6": {
+      "name": "File_6_Binary_mutation_225S_57G.xlsx",
+      "sha256": "25d5042776878d2058bc8b88481a396b5924f516a57b5ce8ac66b460c05196ea",
+      "size": 46567
+    }
+  },
+  "decision_bearing": "primary only; sensitivity variants are reported, not used for classification",
+  "drug_map_sha256": "50dfd06bdc94d3bde4c03f1b3c0bb06f68531e85866ee777d9ff43c8ce42aa4b",
+  "fdr_method": "fdr_bh",
+  "flt3_unknown_policy": "exclude",
+  "frozen_candidate_list_sha256_expected": "80a4fff8eaff11155b2b606ccca1239d1915506bf801c2a43fbc3ae34ee0fc24",
+  "frozen_list_file": "frozen_candidate_list.csv",
+  "genotype": "File_6 binary matrix (genes mutated in >=5/225 samples). FLT3 composite = WES mutation OR clinical FLT3_ITD==1 (File_1.1); WES-negative with missing ITD = UNKNOWN and EXCLUDED from FLT3 tests in the primary analysis",
+  "min_group_n": 10,
+  "not_done": [
+    "no selection-adjusted CIs",
+    "no re-selection or re-ranking",
+    "no pair dropped or added",
+    "no covariate (medium, blast %) adjustment in primary"
+  ],
+  "power_method": "normal approximation at |effect_EB| (frozen shrunken effect) and at the frozen discovery effect: power = Phi(|r|/(2*se) - z_{1-alpha/2}), se = sqrt((n1+n2+1)/(12 n1 n2)). Departure from the BeatAML resampling power (no discovery AUC distributions available for the FIMM scale). Both cohorts use the same effect scale (rank-biserial, range -1..1).",
+  "power_target": 0.8,
+  "primary_outcome": "sDSS (File_3.2), duplicate compound names within a sample collapsed by median",
+  "sample_rule": "one sample per patient; must have exome (File_6) AND DSRT (File_3.2, non-healthy); priority Diagnosis > Refractory > Relapse; ties -> lowest Sample_ID",
+  "sap_version": "1.1",
+  "seed": 20261112,
+  "sensitivity_variants": [
+    "dss",
+    "flt3_unknown_as_negative",
+    "diagnosis_only"
+  ],
+  "sign": "values multiplied by -1; effect>0 = mutated more sensitive (BeatAML convention)",
+  "stats_sha256": "2d62837d7badd5fb3026698adb860c4a50f0a13d59f78b21090a92ef74d8bf52",
+  "test": "two-sided Mann-Whitney U (asymptotic, tie+continuity), rank-biserial effect, percentile bootstrap CI",
+  "unit": "patient (Patient id = Sample_ID prefix, e.g. AML_001_01 -> AML_001)",
+  "validation_fdr": 0.1
+}

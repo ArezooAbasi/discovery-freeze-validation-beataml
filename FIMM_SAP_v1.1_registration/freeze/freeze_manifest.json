@@ -1,0 +1,292 @@
+{
+  "freeze_id": "797f773c78364757bb2a02867f870ae4",
+  "frozen_at_utc": "2026-11-15T08:36:26",
+  "n_candidates": 266,
+  "n_frozen_main": 139,
+  "n_sensitivity": 127,
+  "frozen_candidate_list_sha256": "80a4fff8eaff11155b2b606ccca1239d1915506bf801c2a43fbc3ae34ee0fc24",
+  "frozen_sensitivity_list_sha256": "d04012db2cd94f31f269e7bf72302024ce201d1c4be68d54c87d461a8903309a",
+  "freeze_audit_sha256": "bc8aed8aaad080ba21791d257fdb006c66dcc6a00e6c5c8946c38f625bb40bef",
+  "stable_pairs_sha256": "d19b0e210fbb2c3fa84cdb5ba1ed69b9cc140a0c9740376217f9f5c75d0b87cb",
+  "stability_gate_audit_sha256": "fb6afc3f95bf565dbf38818a69e21731c52f22c5f66484a9d4d4cdbfb9cbee8c",
+  "associations_sha256": "8d5355cdb6b048380910b2bace13f5e6e6be761d5743b10ffd1e31ba012cc6d4",
+  "adjusted_analysis_results_sha256": "76332f5fbfd3c1994d73ef5bc109de5bdfc7a776bf860bb0dc3e8b9e7794aa80",
+  "config_official_sha256": "28f30befc911b8819d7566e7969d0931bdba5e96215de70605b0b4701c59756b",
+  "selection_params": {
+    "NOMINAL_P_MAX": 0.01,
+    "MAIN_MIN_N_PER_GROUP": 20,
+    "SELECT_FDR_Q": 0.1,
+    "EFFECT_MIN_CONSERVATIVE": 0.2,
+    "CI_WIDTH_MAX": 0.6,
+    "MIN_N_EFFECT_RULE": 20,
+    "SENSITIVITY_TOP_N": [
+      10,
+      20,
+      30
+    ],
+    "THRESHOLDS": [
+      10,
+      20,
+      30
+    ],
+    "REFERENCE_THRESHOLD": 20,
+    "TOP_N_FOR_OVERLAP": 20,
+    "DIRECTION_CONSISTENCY_MIN": 95.0,
+    "SPLIT_HALF_DIRECTION_MIN": 90.0,
+    "SPLIT_HALF_MIN_GROUP_N": 5,
+    "N_SPLIT_HALF": 1000,
+    "BOOTSTRAP_B": 2000,
+    "ADJ_PASS_LABELS": [
+      "robust_to_adjustment"
+    ],
+    "ADJ_PASS_LABELS_PERMISSIVE": [
+      "no_confounder_candidate_found",
+      "robust_to_adjustment"
+    ],
+    "ADJ_ATTENUATION_PCT": 50.0,
+    "ADJ_P_SOURCE": "classic",
+    "MAX_COVARIATES_HARD_CAP": 5,
+    "MIN_N_PER_PREDICTOR": 10,
+    "MIN_GENE_MUTATION_COUNT": 5,
+    "COOCCUR_SCREEN_P": 0.05,
+    "OUTCOME_SCREEN_P": 0.05,
+    "RANDOM_SEED": 20261112,
+    "MIN_DRUG_SAMPLES": 30,
+    "MIN_MUTATED": 10,
+    "MIN_MUTATED_WITH_AUC": 10,
+    "MIN_WT_WITH_AUC": 10,
+    "FDR_METHOD": "fdr_bh",
+    "VALIDATION_FDR": 0.1,
+    "POWER_TARGET": 0.8,
+    "N_WY_PERMUTATIONS": 1000,
+    "UNIT": "patient",
+    "CONTROL_PATIENT_IDS": [
+      "0"
+    ],
+    "CONTROL_SUBJECT_IDS": [
+      "2096"
+    ],
+    "COHORT_LABEL_TO_WAVEGROUP": {
+      "waves1+2": "W12",
+      "waves3+4": "W34",
+      "both": "BOTH"
+    },
+    "DNA_REQUIRE_MAPPING_INCLUDE_FLAG": true,
+    "GENE_COLUMN": "symbol",
+    "VARIANT_CLASS_COLUMN": "variant_classification",
+    "EXCLUDED_VARIANT_CLASSES": [
+      "3'flank",
+      "3'utr",
+      "3_prime_utr_variant",
+      "5'flank",
+      "5'utr",
+      "5_prime_utr_variant",
+      "downstream_gene_variant",
+      "igr",
+      "intergenic_variant",
+      "intron",
+      "intron_variant",
+      "non_coding_transcript_exon_variant",
+      "rna",
+      "silent",
+      "synonymous_variant",
+      "upstream_gene_variant"
+    ],
+    "MIN_T_VAF": null,
+    "DRUG_ID_COLUMN": "inhibitor",
+    "DRUG_METRIC": "auc",
+    "DRUG_REPEAT_POLICY": "median",
+    "DRUG_REQUIRE_CONVERGED": false,
+    "DRUG_REQUIRE_PAPER_INCLUSION": false,
+    "DRUG_ALLOWED_STATUS": null,
+    "EXTRA_CONFOUNDING_CHECKS": {
+      "NPM1": [
+        "FLT3",
+        "DNMT3A",
+        "IDH1",
+        "IDH2",
+        "TP53",
+        "ASXL1",
+        "STAG2"
+      ],
+      "NRAS": [
+        "KRAS",
+        "PTPN11",
+        "FLT3"
+      ],
+      "RUNX1": [
+        "FLT3"
+      ]
+    },
+    "FLT3_COMPOSITE": true,
+    "FLT3_GENE": "FLT3",
+    "FLT3_ITD_COLUMN": "FLT3-ITD",
+    "FLT3_ITD_POSITIVE_VALUES": [
+      "positive"
+    ],
+    "FLT3_ITD_NEGATIVE_VALUES": [
+      "negative"
+    ]
+  },
+  "selection_params_sha256": "72ec089c7e062cd7681fe18cb052ddde6a9ceebb885ca0479759b0689a470cb4",
+  "analysis_definition": {
+    "UNIT": "patient",
+    "CONTROL_PATIENT_IDS": [
+      "0"
+    ],
+    "CONTROL_SUBJECT_IDS": [
+      "2096"
+    ],
+    "COHORT_LABEL_TO_WAVEGROUP": {
+      "waves1+2": "W12",
+      "waves3+4": "W34",
+      "both": "BOTH"
+    },
+    "DNA_REQUIRE_MAPPING_INCLUDE_FLAG": true,
+    "GENE_COLUMN": "symbol",
+    "VARIANT_CLASS_COLUMN": "variant_classification",
+    "EXCLUDED_VARIANT_CLASSES": [
+      "3'flank",
+      "3'utr",
+      "3_prime_utr_variant",
+      "5'flank",
+      "5'utr",
+      "5_prime_utr_variant",
+      "downstream_gene_variant",
+      "igr",
+      "intergenic_variant",
+      "intron",
+      "intron_variant",
+      "non_coding_transcript_exon_variant",
+      "rna",
+      "silent",
+      "synonymous_variant",
+      "upstream_gene_variant"
+    ],
+    "MIN_T_VAF": null,
+    "DRUG_ID_COLUMN": "inhibitor",
+    "DRUG_METRIC": "auc",
+    "DRUG_REPEAT_POLICY": "median",
+    "DRUG_REQUIRE_CONVERGED": false,
+    "DRUG_REQUIRE_PAPER_INCLUSION": false,
+    "DRUG_ALLOWED_STATUS": null,
+    "EXTRA_CONFOUNDING_CHECKS": {
+      "NPM1": [
+        "FLT3",
+        "DNMT3A",
+        "IDH1",
+        "IDH2",
+        "TP53",
+        "ASXL1",
+        "STAG2"
+      ],
+      "NRAS": [
+        "KRAS",
+        "PTPN11",
+        "FLT3"
+      ],
+      "RUNX1": [
+        "FLT3"
+      ]
+    },
+    "FLT3_COMPOSITE": true,
+    "FLT3_GENE": "FLT3",
+    "FLT3_ITD_COLUMN": "FLT3-ITD",
+    "FLT3_ITD_POSITIVE_VALUES": [
+      "positive"
+    ],
+    "FLT3_ITD_NEGATIVE_VALUES": [
+      "negative"
+    ]
+  },
+  "analysis_definition_sha256": "2a3b144b0e03eeaa20829729c82f54aaef32a69a987c0b4be4be87f75f81da58",
+  "code_sha256": {
+    "00_build_patient_manifest.py": "d2718eafd9b98d8e69d57924ba2600c32084d4adbcdbda2bd61b5515559697b4",
+    "00b_wave_separation_audit.py": "706ad1b29f93cc0464ff11dd56a559e2c61b9c148dc17c85c010b416ce55ebe8",
+    "00c_both_diagnostic.py": "1abde50daf33a71068e3b5718f25ddde97c5e2a63b1e5b8109da4260d4ea6126",
+    "01_association_screen.py": "2960a04f5fd9c3eede065f40faf936f685c62c355557bb2ea06851e7bdedb5d2",
+    "02_threshold_robustness.py": "d3f7a5644ca9ab288f91a77f59a8a6719e0d1531370518fe3d03077549cd2cf3",
+    "03_stability_checks.py": "8f0b79d226b5683e683a80cd1edd6940f1cf3a2025c709c3b57007a666f20789",
+    "04_export_stable_pairs.py": "1603bbf574086c2272b3ef58fd880609829243a98d9d584cfee5e21f5485be35",
+    "05_drug_name_lookup.py": "0a657f81059f5442584b4f1da578777eb38d1b7cd4dcc6a1ca5eddbaa9eacd58",
+    "06_drug_provenance.py": "b34fbf2f9cd1dd560a6516f60e9eec1da070476250972120e5d37698e489105c",
+    "07_annotate_full_table.py": "fa2b52837b8daa33b297029665925617a3aa9931c65c4d447bee7a4561077b6f",
+    "08_adjusted_analysis.py": "674bd859eb72fc07b45299fa4b4277b0164fb856f6d66dd2500f24f34d52f5ec",
+    "08b_freeze_candidates.py": "c7472a262dee7aa97ffad60eff1df9785a112357fbc82bbee78d8d035905cefe",
+    "08c_global_sensitivity_diagnostic.py": "25e169da83843fb0e41d08bc8aada61ad85d3d9918690acb908147f17e9fb588",
+    "09_sensitivity_negative_control.py": "92f45dd6f6c37f0dd29450b229cde517e849bcba11cbb47ded9397bf6f18a890",
+    "10_prespecified_confounding.py": "f6e3c1560626171dd72b1db37db2fdb55eb5e15ebd941c03a6ae9715426162db",
+    "11_analysis_population.py": "22dbf488b56839c693e566e7c61b35473586ba68a6441083ba0b1b6c5b2899dc",
+    "12_audit.py": "d23cdbf9f8e001e3abd8c4452f99a5830612aab0bdef2587d517380fe67366b7",
+    "13_master_table.py": "24f4d989c40f464e9dbc4981f93fe9b72712f9f86e2c96952eeccb607f20e7e0",
+    "14_validation_report.py": "37e367ac2b40855aae7dea2eb6e3499d2784ee59659f8567de228eb7684bf84b",
+    "15_make_figures.py": "abaeaf4642032a90cf7a59862e59d177ced521547a84377b4f11a08202cb3e8b",
+    "15b_make_figures_detail.py": "a552524cd821f13278805cfe4ba515b6072f45c3067d6593265ffcb6f9c1c624",
+    "16_simulation_benchmark.py": "20ae850f3cebdaeaf802c8c75abbfc40e041c35460c0c93576b461f1d576e056",
+    "audit_dna_timing.py": "72ac0fc1d5ec7654dab6abcfc1611e1e3163a8b3f5158925001ac0fc83da18df",
+    "audit_flt3_itd.py": "483009f529146e0e679f265284f5af3f3785cea79e23cdb8b5e0676c2978f980",
+    "audit_mutation_matrix.py": "77f81a28d3ff05c131a39c255b368aa1bb5ebe1515ae99a1d20d5f99a1d151db",
+    "compare_repro.py": "540c0f905c7057939fb0be088eec5bec8f3c29cfa201a655b566dfd983ad88d9",
+    "fix_simulation_null_label.py": "e9a78d2308adcc2e6ce1b162a88b29bf2e90fe517326fa62d6c8f2e2b82b29df",
+    "safe_io.py": "15412d7ac2823af9282240b45a0180c8eb5ff5a68ebf2d1cecf45b5d7352c523",
+    "test_pipeline.py": "cf68660cb730d82e4ebb57a385aaaae25eac2526c6c388ae777091f755edaacc",
+    "common/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "common/adjust.py": "851765268401c2f37b8c3b8a5019202c52b56b7f729429911566a1abf80b3a7c",
+    "common/cohort.py": "68d50a2304710505ef753840af19ea02b95bc30e2abb15567e84ef60d2e261cd",
+    "common/config_official.py": "28f30befc911b8819d7566e7969d0931bdba5e96215de70605b0b4701c59756b",
+    "common/data.py": "2379ad1a934c07cf5b7c0f8f8afcbb3b1d9f398dd59290c7b63947a2f994e16f",
+    "common/io_official.py": "c3d088ce473d46430f69e935d42096e69c7b1136e24690c2772f79247b5c9a65",
+    "common/screen.py": "4873a91fdb0dbb5927d1096ccbe150db04133ec23193377c63443aab53be6715",
+    "common/selection.py": "b9ad68f450482b0dee6494ac10dba72f3fbc5c0f8c58886585d5a754a9ff1078",
+    "common/stats.py": "2d62837d7badd5fb3026698adb860c4a50f0a13d59f78b21090a92ef74d8bf52",
+    "common/synthetic.py": "1c9495110ccb042ff98acfb5f46fbf5e0c0f4e96f3fa1af90dc7154b14d88cb7"
+  },
+  "code_ast_sha256": {
+    "00_build_patient_manifest.py": "7bbfcf2d2a5ae8f087f6fe0e19cce6c2216316af9c83f63675c88ccab8c25831",
+    "00b_wave_separation_audit.py": "93958f1f24aa109941ed360360e5fc594cffac3a8e696dfe3eb24ec89ebaab75",
+    "00c_both_diagnostic.py": "78b4234d96c674910b74d2e428fcc7c176673a732cc2105b49c5455fc7b1bbcc",
+    "01_association_screen.py": "6842bf1cd6e1e7ee2d8b88e47b8a5d54c13785ffb094c6b851c77fe3bb29c969",
+    "02_threshold_robustness.py": "351d2318d372e00fdbedc9f7c38ef116e96a9660174af29ff60fa041a827c94e",
+    "03_stability_checks.py": "caeb6fc0a97d6e92c67bd2929a28ef2f72eb1cc6f8f090dfbaa22239a677fc38",
+    "04_export_stable_pairs.py": "bc8129cf46b1934e659c0af1015acd23f37c7fd0c35c42877cef0630502473a0",
+    "05_drug_name_lookup.py": "8fc4439e7082bd9764ae7916bc5063651ac6d606258207c773655e13453d4ee2",
+    "06_drug_provenance.py": "fb6e23af799c8dfa5820c98ed5690227720275c0d36be2b50b9bb0bea081b304",
+    "07_annotate_full_table.py": "d7621b6aaae1ad3b32d9e58ea1182900430f877a445914b3c00482184859b7c5",
+    "08_adjusted_analysis.py": "ab755943dee5429b41e5441a6bbcfe6575ac9389977b4680ffc40cde4d30c465",
+    "08b_freeze_candidates.py": "f20cf804f5cf6ef220abe4c620aa6209e35997e9523e884e893356948673ebcc",
+    "08c_global_sensitivity_diagnostic.py": "d5d6f301a9896bc72402d41dee205fc3654cc5dcdc67eedb290a82f98095a11d",
+    "09_sensitivity_negative_control.py": "1bf2984e666e32d434228a15958500224c5cbcabcc6f7dc889e18b97b7c5e978",
+    "10_prespecified_confounding.py": "40e65b97667a1f0d7d788be97574cc9f880916166fd77542bbdf2736fac41940",
+    "11_analysis_population.py": "88c4fddae8a8f528a85bf3fdccd59c35e23c5aeea03c39feaac2c99a1accb595",
+    "12_audit.py": "0ecef6c5f9ddeb4707e704343b6dbdf7e8852e3e0971b8cfc1756a74c3067560",
+    "13_master_table.py": "1b072bc480e4258148c3168d7b52440ca00072b043f71f17768389f2bf41dec9",
+    "14_validation_report.py": "77e1307186a28dfaf040388750eff80fb6a0045cb372988ef1cf9bbccd498408",
+    "15_make_figures.py": "009fa457ef6a9bf19ceb5596a713f57e6198f52c1aed794b953935cf1e4ee9ed",
+    "15b_make_figures_detail.py": "2fd92eec5fbc8029c35aabf4606bbbbf2a5b76d4f7b020d3e7177ee254f7c06c",
+    "16_simulation_benchmark.py": "b6f65135f8eff9e4086583f325687312a187b66005504ddff450ed2503a060ef",
+    "audit_dna_timing.py": "7160018b21fd31f0b8dda80663c0f23e530253c11cf32cedbe876a120eae0f6a",
+    "audit_flt3_itd.py": "0a76da8c9a06e6f181b4f2d068c1d04cc9a493c498d14d12302b9edea8854738",
+    "audit_mutation_matrix.py": "2622052a0bd456d5ed1ba1b96a17b825076a1e0dc3d2fbf5c9f01615fee34dea",
+    "compare_repro.py": "3bbef756394d1af2d352e48a65e8190ad920bf18df38e46abebe124ea24b622f",
+    "fix_simulation_null_label.py": "dd7adffbdb24982ebfb36fda50072f8c760fa68589c921e327a796666b94d2b4",
+    "safe_io.py": "c6381efcaa187953e8efeff595083d45b1892d30d99622cc84c39e277329ce76",
+    "test_pipeline.py": "693361b554f1891b02de62afdb797ea9e2afa14a0f15f509098295029f4f3d8d",
+    "common/__init__.py": "3543b4693a36a1098850b8bc928887694ed59a6deb7d3dfd0339de01f55a77b6",
+    "common/adjust.py": "38d56dd9824cc42cde20f58181ff1fda4796e7c0e801b6eecf957e408914e30d",
+    "common/cohort.py": "eb7b918a7eee9749f486135fc27e698eea2d450c92bfe41bf6e2b224a283f294",
+    "common/config_official.py": "4ba24a3d576f8daa9182fc32cdbad4bddf2c3ba9f310fa343a686ac158412a8a",
+    "common/data.py": "e5a4f16fe8f08e83595c5888091eb9febd958790e0314f0f4a984285f0e67969",
+    "common/io_official.py": "3be0ae7e34fba72e652bb8a92485a035942bb57aec702047eceffe581085f011",
+    "common/screen.py": "3d9d8d261a9172925efb4ffbc23acfbc0cbff15aadac4e452c7a2000f3272853",
+    "common/selection.py": "c5f0e37b44115ab360ec16b3c54bcfe23497d14af4c02a2c0dc5abfafc341260",
+    "common/stats.py": "3fa59a9c34c2b96dce123a489555b10c2aec5b726198db286a596030e3a85238",
+    "common/synthetic.py": "bf0900d9e9f431d7a9ae26253edddcfac9caa8118df5e3d3556696c5b624079b"
+  },
+  "patient_manifest_sha256": "4cd78345b7ff90a3a8f5122b7decda7b1e3051f01571b1ac599e9a42c518220e",
+  "source_sha256": {
+    "mapping": "5581140cedd3348ec78bed878c27aa12c9538a5fab115324b91ca56aa138f0fc",
+    "clinical": "bc692f647f93945e1cf883271af5501bf75c8af3e681676241093c198ed167ad",
+    "mutations": "5a5a5eb8f492b1385aebe85c490b9333f65590f09391a7c1951b04dd1dba1680",
+    "drug": "d4bc5f0d91f66314107411e0f2511adc987e29df5b83d9b03df56d3d12928314"
+  }
+}
